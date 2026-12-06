@@ -6,6 +6,18 @@
 
 ---
 
+## 1-Click Developer Packages (`@unykorn-org`)
+
+Zero-dependency Node.js 22 ESM packages and GitHub Actions with `100%` Community Health scores, SSH-signed `v1.0.0` releases, and 1-Click GitHub Codespaces:
+
+| Package | Release | 1-Click Codespaces | Instant `npx` / Action Quickstart |
+|---|---|---|---|
+| [`unykorn-org/x402-quickstart`](https://github.com/unykorn-org/x402-quickstart) | `v1.0.0` | [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/unykorn-org/x402-quickstart) | `npx github:unykorn-org/x402-quickstart doctor` |
+| [`unykorn-org/unykorn-chain-sdk`](https://github.com/unykorn-org/unykorn-chain-sdk) | `v1.0.0` | [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/unykorn-org/unykorn-chain-sdk) | `npx github:unykorn-org/unykorn-chain-sdk chains` |
+| [`unykorn-org/x402-ci-gate`](https://github.com/unykorn-org/x402-ci-gate) | `v1.0.0` | [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/unykorn-org/x402-ci-gate) | `npx github:unykorn-org/x402-ci-gate --path .` |
+
+---
+
 ## Verified Production Domains & Endpoints
 
 | Surface | Endpoint | Status |
