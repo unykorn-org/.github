@@ -66,12 +66,12 @@ Our verified public software rails are maintained alongside [`@FTHTrading`](http
 
 | Repository | Release | Capability | License |
 |---|---|---|---|
-| [`FTHTrading/genesis402-agent-kit`](https://github.com/FTHTrading/genesis402-agent-kit) | `v0.4.0` | `genesis402-mcp@0.4.0` (npm + Official MCP Registry + GHCR) with caller-signed quote guard on Base and XRPL | MIT |
-| [`FTHTrading/genesis402-plugins`](https://github.com/FTHTrading/genesis402-plugins) | `v1.1.0` | Live Claude Code plugin and framework adapters (ElizaOS, Coinbase AgentKit, LangChain, OpenClaw) | MIT |
+| [`FTHTrading/genesis402-agent-kit`](https://github.com/FTHTrading/genesis402-agent-kit) | `v0.4.0` | `genesis402-mcp@0.4.0` (npm + Official MCP Registry + GHCR) with caller-signed quote guard on Base and XRPL | All rights reserved |
+| [`FTHTrading/genesis402-plugins`](https://github.com/FTHTrading/genesis402-plugins) | `v1.1.0` | Live Claude Code plugin and framework adapters (ElizaOS, Coinbase AgentKit, LangChain, OpenClaw) | All rights reserved |
 | [`FTHTrading/genesis402-stellar-facilitator`](https://github.com/FTHTrading/genesis402-stellar-facilitator) | `v1.0.0` | Non-custodial x402 payment facilitator for Stellar USDC via Soroban auth entries and atomic settlement | Apache-2.0 |
-| [`FTHTrading/btc402-verify`](https://github.com/FTHTrading/btc402-verify) | `v1.1.0` | Zero-dependency verifier, CLI, and GitHub Action for btc402 Ed25519 receipts and Base USDC settlement | MIT |
-| [`FTHTrading/402-truth`](https://github.com/FTHTrading/402-truth) | `v1.1.0` | `genesis402-receipt-v1` offline verifier, specification, and GitHub Action for RFC 6962 inclusion proofs | MIT |
-| [`FTHTrading/truth-adapters-`](https://github.com/FTHTrading/truth-adapters-) | `v0.1.0` | Translation-only observation adapters, x402-gated witness gateway, and MCP server on frozen truth schema | MIT |
+| [`FTHTrading/btc402-verify`](https://github.com/FTHTrading/btc402-verify) | `v1.1.0` | Zero-dependency verifier, CLI, and GitHub Action for btc402 Ed25519 receipts and Base USDC settlement | All rights reserved |
+| [`FTHTrading/402-truth`](https://github.com/FTHTrading/402-truth) | `v1.1.0` | `genesis402-receipt-v1` offline verifier, specification, and GitHub Action for RFC 6962 inclusion proofs | All rights reserved |
+| [`FTHTrading/truth-adapters-`](https://github.com/FTHTrading/truth-adapters-) | `v0.1.0` | Translation-only observation adapters, x402-gated witness gateway, and MCP server on frozen truth schema | All rights reserved |
 
 ---
 
