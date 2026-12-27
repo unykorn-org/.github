@@ -24,6 +24,7 @@ Zero-dependency Node.js 22 ESM packages and GitHub Actions with `100%` Community
 |---|---|---|
 | **Corporate Domain** | `https://unykorn.org` | DNS-verified on GitHub (`@unykorn-org`) |
 | **Genesis402 Pay-Per-Call Protocol** | `https://genesis402.com` | DNS-verified · Live x402 / MPP gateway |
+| **Genesis402 One** | `https://one.genesis402.com` | Live · Run by Genesis402 DAO LLC · [What's proven](https://one.genesis402.com/proven.html) |
 | **UnyKorn Record Chain & Infrastructure** | `https://unykorn.ai` | DNS-verified · Besu L1 gate (`eip155:37332`) & explorer |
 | **DigitalGiant Ecosystem** | `https://digitalgiant.xyz` | DNS-verified · Institutional launch surface |
 | **Hosted Streamable HTTP MCP** | `https://twin.unykorn.org/mcp` | Live autonomous agent settlement endpoint |
