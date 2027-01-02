@@ -90,5 +90,5 @@ Our verified public software rails are maintained alongside [`@FTHTrading`](http
 |---|---|---|
 | **GitHub Sponsors (Monthly & One-Time)** | `$25/mo`, `$250/mo`, `$1,500/mo`, `$5,000/mo` retainers + `$500` / `$2,500` / `$10,000` engagements | [Sponsor @FTHTrading](https://github.com/sponsors/FTHTrading) |
 | **Pay-Per-Call Settlement API** | Metered Base USDC (`eip155:8453`) calls across 380 OpenAPI endpoints | `https://genesis402.com` |
-| **Enterprise Licensing & Advisory** | Private RWA/TEV/Carbon/Control-Plane evaluation and custom deployment | `kevan@unykorn.org` / `kevan.burns@fthtrading.com` |
+| **Enterprise Licensing & Advisory** | Private RWA/TEV/Carbon/Control-Plane evaluation and custom deployment | `support@unykorn.org` / `kevan.burns@fthtrading.com` |
 | **Security Disclosures** | Coordinated vulnerability reporting | `security@unykorn.org` |
